@@ -2,8 +2,9 @@ const express = require('express');
 const mongoose = require('mongoose');
 const path = require('path');
 const app = express();
-const homerouter= require('./routes/home.route')
 
+const homerouter= require('./routes/home.route')
+const productrouter= require('./routes/products.route')
 
 const DB_Url = 'mongodb://localhost:27017/OnlineShop';
 
@@ -28,5 +29,4 @@ app.set('views', path.join(__dirname, 'views'));
 });
 
 app.use('/', homerouter);
-
-
+app.use('/', productrouter);

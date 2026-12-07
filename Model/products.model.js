@@ -25,3 +25,11 @@ exports.getProductsByCategory = async (category) => {
         throw err;
     }
 };
+
+exports.getProductById = async (id) => {
+    try {
+        return await Product.findById(id);
+    } catch (err) {
+        throw err;
+    }
+};  
