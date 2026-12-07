@@ -25,7 +25,7 @@ exports.getProductsByCategory = async (category) => {
         throw err;
     }
 };
-
+// get product by id
 exports.getProductById = async (id) => {
     try {
         return await Product.findById(id);
